@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowUp, Mail, MapPin, Phone } from "lucide-react";
 import { navLinks, site } from "@/data/site";
 import { SocialLinks } from "@/components/social-links";
+import { SiteBrandMark } from "@/components/site-brand-mark";
 
 const exploreLinks = navLinks.filter((l) => l.to !== "/");
 
@@ -18,9 +19,7 @@ export function SiteFooter() {
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="flex flex-col gap-4">
             <Link to="/" className="flex items-center gap-2.5">
-              <span className="grid size-9 place-items-center rounded-xl bg-primary font-display text-lg font-bold text-primary-foreground">
-                A
-              </span>
+              <SiteBrandMark />
               <span className="font-display text-lg font-semibold tracking-tight text-foreground">
                 {site.brand}
                 <span className="text-primary">.</span>

@@ -3,6 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { navLinks, site } from "@/data/site";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { SiteBrandMark } from "@/components/site-brand-mark";
 import { cn } from "@/lib/utils";
 
 export function SiteHeader() {
@@ -27,9 +28,7 @@ export function SiteHeader() {
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <Link to="/" className="flex shrink-0 items-center gap-2.5" aria-label="Home">
-          <span className="grid size-9 place-items-center rounded-xl bg-primary font-display text-lg font-bold text-primary-foreground">
-            A
-          </span>
+          <SiteBrandMark />
           <span className="font-display text-lg font-semibold tracking-tight text-foreground">
             {site.brand}
             <span className="text-primary">.</span>
